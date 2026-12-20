@@ -3,7 +3,7 @@ const path = require('path')
 
 const ROOT = path.resolve(__dirname, '..')
 const MUSIC_DIR = path.join(ROOT, 'source', 'music')
-const LYRIC_SOURCE_DIR = process.env.LYRIC_SOURCE_DIR || 'E:\\CloudMusic\\VipSongsDownload'
+const LYRIC_SOURCE_DIR = process.env.LYRIC_SOURCE_DIR
 const COVER_DIR = path.join(MUSIC_DIR, 'covers')
 const LYRIC_DIR = path.join(MUSIC_DIR, 'lyrics')
 const PLAYLIST_FILE = path.join(ROOT, 'source', 'js', 'global-aplayer-playlist.js')
@@ -13,7 +13,20 @@ const ensureDir = dir => {
   fs.mkdirSync(dir, { recursive: true })
 }
 
-const toUrl = value => encodeURI(value.replace(/\\/g, '/'))
+const toUrl = value => value.replace(/\\/g, '/').split('/').map(encodeURIComponent).join('/')
+
+const writeIfChanged = (filename, content) => {
+  const buffer = Buffer.isBuffer(content) ? content : Buffer.from(content)
+  if (fs.existsSync(filename) && fs.readFileSync(filename).equals(buffer)) return
+
+  const temporaryFile = `${filename}.${process.pid}.tmp`
+  try {
+    fs.writeFileSync(temporaryFile, buffer)
+    fs.renameSync(temporaryFile, filename)
+  } finally {
+    if (fs.existsSync(temporaryFile)) fs.unlinkSync(temporaryFile)
+  }
+}
 
 const splitSongName = filename => {
   const basename = path.basename(filename, path.extname(filename))
@@ -87,7 +100,7 @@ const extractCover = (mp3Path, basename) => {
       const ext = mime.includes('png') ? '.png' : '.jpg'
       const outputName = `${basename}${ext}`
       const outputPath = path.join(COVER_DIR, outputName)
-      fs.writeFileSync(outputPath, frame.subarray(imageStart))
+      writeIfChanged(outputPath, frame.subarray(imageStart))
 
       return `/music/covers/${outputName}`
     }
@@ -98,21 +111,24 @@ const extractCover = (mp3Path, basename) => {
   return null
 }
 
-const copyLyric = basename => {
-  const source = path.join(LYRIC_SOURCE_DIR, `${basename}.lrc`)
-  if (!fs.existsSync(source)) return null
+const readLyric = filename => {
+  if (!filename || !fs.existsSync(filename)) return ''
 
+  return fs.readFileSync(filename, 'utf8')
+    .split(/\r?\n/)
+    .map(line => line.trim())
+    .filter(line => /^\[\d{2}:\d{2}(?:\.\d{1,3})?\]/.test(line))
+    .join('\n')
+}
+
+const copyLyric = basename => {
   const targetName = `${basename}.lrc`
   const target = path.join(LYRIC_DIR, targetName)
-  const content = fs
-    .readFileSync(source, 'utf8')
-    .split(/\r?\n/)
-    .filter(line => /^\[\d{2}:\d{2}(?:\.\d{1,3})?\]/.test(line.trim()))
-    .join('\n')
+  const source = LYRIC_SOURCE_DIR && path.join(LYRIC_SOURCE_DIR, targetName)
+  const importedLyric = readLyric(source)
 
-  fs.writeFileSync(target, `${content}\n`, 'utf8')
-
-  return `/music/lyrics/${targetName}`
+  if (importedLyric) writeIfChanged(target, `${importedLyric}\n`)
+  return importedLyric || readLyric(target) ? `/music/lyrics/${targetName}` : null
 }
 
 const main = () => {
@@ -140,9 +156,13 @@ const main = () => {
 
   const output = `window.GLOBAL_APLAYER_PLAYLIST = ${JSON.stringify(songs, null, 2)}\n`
 
-  fs.writeFileSync(PLAYLIST_FILE, output, 'utf8')
+  writeIfChanged(PLAYLIST_FILE, output)
 
-  console.log(`Generated ${songs.length} songs in ${path.relative(ROOT, PLAYLIST_FILE)}`)
+  const missingLyrics = songs.filter(song => !song.lrc)
+  console.log(`Generated ${songs.length} songs (${songs.length - missingLyrics.length} with lyrics) in ${path.relative(ROOT, PLAYLIST_FILE)}`)
+  if (missingLyrics.length) {
+    console.warn(`Missing lyrics for ${missingLyrics.length} songs: ${missingLyrics.map(song => song.name).join(', ')}`)
+  }
 }
 
 if (require.main === module) {

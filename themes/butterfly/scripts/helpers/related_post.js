@@ -62,7 +62,7 @@ hexo.extend.helper.register('related_posts', function (currentPost, allPosts) {
       const className = postDesc ? 'pagination-related' : 'pagination-related no-desc'
       result += `<a class="${className}" href="${url_for(path)}" title="${title}">`
       if (cover_type === 'img') {
-        result += `<img class="cover" src="${url_for(cover)}" alt="cover">`
+        result += `<img class="cover" src="${url_for(this.cover_preview(cover, 800))}" alt="cover">`
       } else {
         result += `<div class="cover" style="background: ${cover}"></div>`
       }

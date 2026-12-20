@@ -44,9 +44,9 @@ window.GLOBAL_APLAYER_PLAYLIST = [
   {
     "name": "出山",
     "artist": "花粥,王胜娚",
-    "url": "/music/%E8%8A%B1%E7%B2%A5,%E7%8E%8B%E8%83%9C%E5%A8%9A%20-%20%E5%87%BA%E5%B1%B1.mp3",
-    "cover": "/music/covers/%E8%8A%B1%E7%B2%A5,%E7%8E%8B%E8%83%9C%E5%A8%9A%20-%20%E5%87%BA%E5%B1%B1.jpg",
-    "lrc": "/music/lyrics/%E8%8A%B1%E7%B2%A5,%E7%8E%8B%E8%83%9C%E5%A8%9A%20-%20%E5%87%BA%E5%B1%B1.lrc"
+    "url": "/music/%E8%8A%B1%E7%B2%A5%2C%E7%8E%8B%E8%83%9C%E5%A8%9A%20-%20%E5%87%BA%E5%B1%B1.mp3",
+    "cover": "/music/covers/%E8%8A%B1%E7%B2%A5%2C%E7%8E%8B%E8%83%9C%E5%A8%9A%20-%20%E5%87%BA%E5%B1%B1.jpg",
+    "lrc": "/music/lyrics/%E8%8A%B1%E7%B2%A5%2C%E7%8E%8B%E8%83%9C%E5%A8%9A%20-%20%E5%87%BA%E5%B1%B1.lrc"
   },
   {
     "name": "行者-",
@@ -58,9 +58,9 @@ window.GLOBAL_APLAYER_PLAYLIST = [
   {
     "name": "刀马旦",
     "artist": "李玟,周杰伦",
-    "url": "/music/%E6%9D%8E%E7%8E%9F,%E5%91%A8%E6%9D%B0%E4%BC%A6%20-%20%E5%88%80%E9%A9%AC%E6%97%A6.mp3",
-    "cover": "/music/covers/%E6%9D%8E%E7%8E%9F,%E5%91%A8%E6%9D%B0%E4%BC%A6%20-%20%E5%88%80%E9%A9%AC%E6%97%A6.jpg",
-    "lrc": "/music/lyrics/%E6%9D%8E%E7%8E%9F,%E5%91%A8%E6%9D%B0%E4%BC%A6%20-%20%E5%88%80%E9%A9%AC%E6%97%A6.lrc"
+    "url": "/music/%E6%9D%8E%E7%8E%9F%2C%E5%91%A8%E6%9D%B0%E4%BC%A6%20-%20%E5%88%80%E9%A9%AC%E6%97%A6.mp3",
+    "cover": "/music/covers/%E6%9D%8E%E7%8E%9F%2C%E5%91%A8%E6%9D%B0%E4%BC%A6%20-%20%E5%88%80%E9%A9%AC%E6%97%A6.jpg",
+    "lrc": "/music/lyrics/%E6%9D%8E%E7%8E%9F%2C%E5%91%A8%E6%9D%B0%E4%BC%A6%20-%20%E5%88%80%E9%A9%AC%E6%97%A6.lrc"
   },
   {
     "name": "什么是逍遥",
@@ -86,9 +86,9 @@ window.GLOBAL_APLAYER_PLAYLIST = [
   {
     "name": "纸船",
     "artist": "薛之谦,郁可唯",
-    "url": "/music/%E8%96%9B%E4%B9%8B%E8%B0%A6,%E9%83%81%E5%8F%AF%E5%94%AF%20-%20%E7%BA%B8%E8%88%B9.mp3",
-    "cover": "/music/covers/%E8%96%9B%E4%B9%8B%E8%B0%A6,%E9%83%81%E5%8F%AF%E5%94%AF%20-%20%E7%BA%B8%E8%88%B9.jpg",
-    "lrc": "/music/lyrics/%E8%96%9B%E4%B9%8B%E8%B0%A6,%E9%83%81%E5%8F%AF%E5%94%AF%20-%20%E7%BA%B8%E8%88%B9.lrc"
+    "url": "/music/%E8%96%9B%E4%B9%8B%E8%B0%A6%2C%E9%83%81%E5%8F%AF%E5%94%AF%20-%20%E7%BA%B8%E8%88%B9.mp3",
+    "cover": "/music/covers/%E8%96%9B%E4%B9%8B%E8%B0%A6%2C%E9%83%81%E5%8F%AF%E5%94%AF%20-%20%E7%BA%B8%E8%88%B9.jpg",
+    "lrc": "/music/lyrics/%E8%96%9B%E4%B9%8B%E8%B0%A6%2C%E9%83%81%E5%8F%AF%E5%94%AF%20-%20%E7%BA%B8%E8%88%B9.lrc"
   },
   {
     "name": "海底",
@@ -114,9 +114,9 @@ window.GLOBAL_APLAYER_PLAYLIST = [
   {
     "name": "走在小路上",
     "artist": "Badago吧嗒,校长$even",
-    "url": "/music/Badago%E5%90%A7%E5%97%92,%E6%A0%A1%E9%95%BF$even%20-%20%E8%B5%B0%E5%9C%A8%E5%B0%8F%E8%B7%AF%E4%B8%8A.mp3",
-    "cover": "/music/covers/Badago%E5%90%A7%E5%97%92,%E6%A0%A1%E9%95%BF$even%20-%20%E8%B5%B0%E5%9C%A8%E5%B0%8F%E8%B7%AF%E4%B8%8A.jpg",
-    "lrc": "/music/lyrics/Badago%E5%90%A7%E5%97%92,%E6%A0%A1%E9%95%BF$even%20-%20%E8%B5%B0%E5%9C%A8%E5%B0%8F%E8%B7%AF%E4%B8%8A.lrc"
+    "url": "/music/Badago%E5%90%A7%E5%97%92%2C%E6%A0%A1%E9%95%BF%24even%20-%20%E8%B5%B0%E5%9C%A8%E5%B0%8F%E8%B7%AF%E4%B8%8A.mp3",
+    "cover": "/music/covers/Badago%E5%90%A7%E5%97%92%2C%E6%A0%A1%E9%95%BF%24even%20-%20%E8%B5%B0%E5%9C%A8%E5%B0%8F%E8%B7%AF%E4%B8%8A.jpg",
+    "lrc": "/music/lyrics/Badago%E5%90%A7%E5%97%92%2C%E6%A0%A1%E9%95%BF%24even%20-%20%E8%B5%B0%E5%9C%A8%E5%B0%8F%E8%B7%AF%E4%B8%8A.lrc"
   },
   {
     "name": "句号",

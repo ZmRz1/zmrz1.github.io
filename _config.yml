@@ -104,103 +104,10 @@ deploy:
   type: git
   repo: git@github.com:ZmRz1/zmrz1.github.io.git
   branch: main
-cover:
-  enable: true
-favicon: /images/wallpar (1).png
-banner:
-  enable: true
-  title: 做别人想不到的，做别人想到做不到的，做别人想到做得到不想做的
-  border: true
-  cloud:
-    enable: true
-    color: white
-  go_down:
-    enable: true
-    icon: ri:arrow-down-s-line
-notice:
-  enable: true
-  content: 娆㈣繋鍏変复鎴戠殑涓栫晫
-bg_image:
-  enable: true
-  url: /images/銆愬摬椋庡绾搞€慡NAFFUR-鍔ㄦ极灏戝コ.png
-  # dark:
-  blur: 10px # 璁剧疆鑳屾櫙妯＄硦绋嬪害
-  opacity: 0.6
-# _config.yun.yml
-medium_zoom: true
-avatar:
-  enable: true
-  url: /images/avatar.png
-  rounded: true
-  opacity: 1
-  mickey_mouse: false
-  status:
-    enable: true
-    message: 鍥涘鑺卞紑
-sidebar:
-  position: left
-  display: post
-  bg_image:
-  url:
-  bg_position: bottom 3rem center
-  tagcloud:
-    enable: false
-    amount: 20
-pages:
-  - name: 鎴戠殑灏忎紮浼翠滑
-    url: /links/
-    icon: ri:genderless-line
-    color: dodgerblue
-menu:
-  home:
-    path: /
-    icon: ri:home-4-line
-  list:
-    - type: archives
-      path: /archives/
-      icon: ri:archive-line
-    - type: categories
-      path: /categories/
-      icon: ri:folder-2-line
-    - type: tags
-      path: /tags/
-      icon: ri:price-tag-3-line
-footer:
-  since: 2024
-  powered:
-    enable: true
-  live_time:
-    enable: true
-    prefix: 鎰熻阿闄即
-    suffix: (鈼?鈼?鈼?
-    start_time: '2025-01-28T00:00:00'
-  support:
-    enable: true
-    title: ZmRz
-    link: https://yunshuibian.github.io/_
-  custom_text: YourText <a href="yourLink" rel="noopener" target="_blank">Description</a>
-fireworks:
-  enable: true
-  colors:
-    - '102, 167, 221'
-    - '62, 131, 225'
-    - '33, 78, 194'
-scrollreveal:
-  enable: true
-  targets:
-    - .post-card
-    - .markdown-body img
 wordcount:
   enable: true
   count: true
   time: true
-say:
-  enable: true
-  api: https://cdn.jsdelivr.net/gh/ElpsyCN/say@gh-pages/sentences.json
-  # https://developer.hitokoto.cn/sentence/
-  hitokoto:
-    enable: true
-    api: https://v1.hitokoto.cn
 aplayer:
   meting: true
   asset_inject: false

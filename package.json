@@ -3,11 +3,13 @@
   "version": "0.0.0",
   "private": true,
   "scripts": {
-    "build": "npm run music && hexo generate",
+    "build": "npm run music && hexo clean && hexo generate --bail --concurrency 4 && npm run check",
     "clean": "hexo clean",
-    "deploy": "hexo deploy",
+    "deploy": "npm test && npm run build && node scripts/deploy-site.js",
     "server": "hexo server",
-    "music": "node scripts/generate-music-playlist.js"
+    "music": "node scripts/generate-music-playlist.js",
+    "check": "node scripts/check-site.js",
+    "test": "node --test tests/*.test.js"
   },
   "hexo": {
     "version": "7.3.0"
@@ -21,7 +23,6 @@
     "hexo-generator-index": "^3.0.0",
     "hexo-generator-search": "^2.4.3",
     "hexo-generator-tag": "^2.0.0",
-    "hexo-render-pug": "^2.1.4",
     "hexo-renderer-ejs": "^2.0.0",
     "hexo-renderer-marked": "^6.0.0",
     "hexo-renderer-pug": "^3.0.0",
@@ -33,5 +34,10 @@
     "hexo-wordcount": "^6.0.1",
     "meting": "^2.0.1",
     "sass": "^1.89.2"
+  },
+  "devDependencies": {
+    "htmlparser2": "10.0.0",
+    "js-yaml": "4.1.1",
+    "sharp": "0.34.5"
   }
 }
