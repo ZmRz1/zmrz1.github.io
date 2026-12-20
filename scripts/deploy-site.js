@@ -101,7 +101,8 @@ function main() {
     fs.cpSync(publicDirectory, publishDirectory, { recursive: true, force: true })
 
     runGit(['add', '--all'], publishDirectory)
-    runGit(['diff', '--cached', '--check'], publishDirectory)
+    // Generated templates and quoted terminal output can contain trailing spaces.
+    runGit(['-c', 'core.whitespace=-blank-at-eol', 'diff', '--cached', '--check'], publishDirectory)
     const change = spawnSync('git', ['diff', '--cached', '--quiet'], { cwd: publishDirectory })
     if (change.status === 0) {
       console.log('GitHub Pages already matches the checked build.')
