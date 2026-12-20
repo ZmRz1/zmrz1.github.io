@@ -14,10 +14,10 @@
     const player = new APlayer({
       container,
       fixed: true,
-      autoplay: true,
+      autoplay: false,
       order: 'list',
       loop: 'all',
-      preload: 'auto',
+      preload: 'metadata',
       mutex: true,
       lrcType: 3,
       volume: 0.7,
@@ -27,13 +27,6 @@
     })
 
     if (player.audio) player.audio.playbackRate = 1
-    if (typeof player.play === 'function') {
-      const playPromise = player.play()
-      if (playPromise && typeof playPromise.catch === 'function') {
-        playPromise.catch(() => {})
-      }
-    }
-
     window.globalFixedAPlayer = player
   }
 
