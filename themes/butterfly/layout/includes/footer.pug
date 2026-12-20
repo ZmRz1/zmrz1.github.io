@@ -1,0 +1,16 @@
+- const currentYear = new Date().getFullYear()
+- const ownerSince = theme.footer && theme.footer.owner ? theme.footer.owner.since : null
+- const footerYear = ownerSince && ownerSince !== currentYear ? `${ownerSince} - ${currentYear}` : `${currentYear}`
+- const footerCopyright = theme.footer ? theme.footer.copyright : null
+- const showFrameworkInfo = typeof footerCopyright === 'object' ? footerCopyright.enable !== false : footerCopyright !== false
+
+#footer-wrap
+  .footer-content
+    span.footer-text= `© ${footerYear} ${config.author || config.title}`
+    if showFrameworkInfo
+      span.footer-separator |
+      span.footer-text
+        | Powered by
+        a(href='https://hexo.io/', target='_blank', rel='noopener noreferrer')  Hexo
+        |  &
+        a(href='https://butterfly.js.org/', target='_blank', rel='noopener noreferrer')  Butterfly

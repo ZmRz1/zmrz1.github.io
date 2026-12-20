@@ -1,0 +1,206 @@
+# Hexo Configuration
+## Docs: https://hexo.io/docs/configuration.html
+## Source: https://github.com/hexojs/hexo/
+
+# Site
+title: n0ne
+subtitle: '总有人间一两风'
+description: '总有人间一两风，填我十万八千梦'
+keywords: 热爱
+author: n0ne
+language: zh-CN
+timezone: ''
+
+# URL
+## Set your site url here. For example, if you use GitHub Page, set url as 'https://username.github.io/project'
+url: https://n0neme.top
+permalink: :year/:month/:day/:title/
+permalink_defaults:
+pretty_urls:
+  trailing_index: true # Set to false to remove trailing 'index.html' from permalinks
+  trailing_html: true # Set to false to remove trailing '.html' from permalinks
+
+# Directory
+source_dir: source
+public_dir: public
+tag_dir: tags
+archive_dir: archives
+category_dir: categories
+code_dir: downloads/code
+i18n_dir: :lang
+skip_render:
+
+# Writing
+new_post_name: :title.md # File name of new posts
+default_layout: post
+titlecase: false # Transform title into titlecase
+external_link:
+  enable: true # Open external links in new tab
+  field: site # Apply to the whole site
+  exclude: ''
+filename_case: 0
+render_drafts: false
+post_asset_folder: true
+relative_link: false
+future: true
+syntax_highlighter: highlight.js
+highlight:
+  line_number: true
+  auto_detect: false
+  tab_replace: ''
+  wrap: true
+  hljs: false
+prismjs:
+  preprocess: true
+  line_number: true
+  tab_replace: ''
+
+# Home page setting
+# path: Root path for your blogs index page. (default = '')
+# per_page: Posts displayed per page. (0 = disable pagination)
+# order_by: Posts order. (Order by date descending by default)
+index_generator:
+  path: ''
+  per_page: 10
+  order_by: -date
+
+# Category & Tag
+default_category: uncategorized
+category_map:
+tag_map:
+
+# Metadata elements
+## https://developer.mozilla.org/en-US/docs/Web/HTML/Element/meta
+meta_generator: true
+
+# Date / Time format
+## Hexo uses Moment.js to parse and display date
+## You can customize the date format as defined in
+## http://momentjs.com/docs/#/displaying/format/
+date_format: YYYY-MM-DD
+time_format: HH:mm:ss
+## updated_option supports 'mtime', 'date', 'empty'
+updated_option: 'mtime'
+
+# Pagination
+## Set per_page to 0 to disable pagination
+per_page: 10
+pagination_dir: page
+
+# Include / Exclude file(s)
+## include:/exclude: options only apply to the 'source/' folder
+include:
+exclude:
+ignore:
+
+# Extensions
+## Plugins: https://hexo.io/plugins/
+## Themes: https://hexo.io/themes/
+theme: butterfly
+
+# Deployment
+## Docs: https://hexo.io/docs/one-command-deployment
+deploy:
+  type: git
+  repo: git@github.com:ZmRz1/zmrz1.github.io.git
+  branch: main
+cover:
+  enable: true
+favicon: /images/wallpar (1).png
+banner:
+  enable: true
+  title: 做别人想不到的，做别人想到做不到的，做别人想到做得到不想做的
+  border: true
+  cloud:
+    enable: true
+    color: white
+  go_down:
+    enable: true
+    icon: ri:arrow-down-s-line
+notice:
+  enable: true
+  content: 娆㈣繋鍏変复鎴戠殑涓栫晫
+bg_image:
+  enable: true
+  url: /images/銆愬摬椋庡绾搞€慡NAFFUR-鍔ㄦ极灏戝コ.png
+  # dark:
+  blur: 10px # 璁剧疆鑳屾櫙妯＄硦绋嬪害
+  opacity: 0.6
+# _config.yun.yml
+medium_zoom: true
+avatar:
+  enable: true
+  url: /images/avatar.png
+  rounded: true
+  opacity: 1
+  mickey_mouse: false
+  status:
+    enable: true
+    message: 鍥涘鑺卞紑
+sidebar:
+  position: left
+  display: post
+  bg_image:
+  url:
+  bg_position: bottom 3rem center
+  tagcloud:
+    enable: false
+    amount: 20
+pages:
+  - name: 鎴戠殑灏忎紮浼翠滑
+    url: /links/
+    icon: ri:genderless-line
+    color: dodgerblue
+menu:
+  home:
+    path: /
+    icon: ri:home-4-line
+  list:
+    - type: archives
+      path: /archives/
+      icon: ri:archive-line
+    - type: categories
+      path: /categories/
+      icon: ri:folder-2-line
+    - type: tags
+      path: /tags/
+      icon: ri:price-tag-3-line
+footer:
+  since: 2024
+  powered:
+    enable: true
+  live_time:
+    enable: true
+    prefix: 鎰熻阿闄即
+    suffix: (鈼?鈼?鈼?
+    start_time: '2025-01-28T00:00:00'
+  support:
+    enable: true
+    title: ZmRz
+    link: https://yunshuibian.github.io/_
+  custom_text: YourText <a href="yourLink" rel="noopener" target="_blank">Description</a>
+fireworks:
+  enable: true
+  colors:
+    - '102, 167, 221'
+    - '62, 131, 225'
+    - '33, 78, 194'
+scrollreveal:
+  enable: true
+  targets:
+    - .post-card
+    - .markdown-body img
+wordcount:
+  enable: true
+  count: true
+  time: true
+say:
+  enable: true
+  api: https://cdn.jsdelivr.net/gh/ElpsyCN/say@gh-pages/sentences.json
+  # https://developer.hitokoto.cn/sentence/
+  hitokoto:
+    enable: true
+    api: https://v1.hitokoto.cn
+aplayer:
+  meting: true
+  asset_inject: false

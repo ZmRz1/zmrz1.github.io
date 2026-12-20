@@ -1,0 +1,38 @@
+#loading-box
+  .loading-left-bg
+  .loading-right-bg
+  .spinner-box
+    .configure-border-1
+      .configure-core
+    .configure-border-2
+      .configure-core
+    .loading-word= _p('loading')
+
+script.
+  (()=>{
+    const $loadingBox = document.getElementById('loading-box')
+    let loadingTimer = null
+    const preloader = {
+      endLoading: () => {
+        clearTimeout(loadingTimer)
+        $loadingBox.classList.add('loaded')
+        $loadingBox.classList.remove('loading-active')
+      },
+      initLoading: () => {
+        $loadingBox.classList.remove('loaded')
+        $loadingBox.classList.remove('loading-active')
+        clearTimeout(loadingTimer)
+        loadingTimer = setTimeout(() => {
+          $loadingBox.classList.add('loading-active')
+        }, 120)
+      }
+    }
+
+    preloader.initLoading()
+    window.addEventListener('load', preloader.endLoading)
+
+    if (!{theme.pjax && theme.pjax.enable}) {
+      btf.addGlobalFn('pjaxSend', preloader.initLoading, 'preloader_init')
+      btf.addGlobalFn('pjaxComplete', preloader.endLoading, 'preloader_end')
+    }
+  })()
