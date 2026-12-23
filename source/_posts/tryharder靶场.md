@@ -1,5 +1,6 @@
 ---
 title: tryhearder靶场
+cover: /images/covers/【哲风壁纸】红色眼睛-红色眼睛女生.jpg
 date: 2025-12-22 17:08:46
 tags: 渗透靶场
 ---

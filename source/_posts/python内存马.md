@@ -1,5 +1,6 @@
 ---
 title: python内存马
+cover: /images/covers/215912f0V8K.jpg
 date: 2025-10-21 18:00:56
 tags:
   ctf基础知识

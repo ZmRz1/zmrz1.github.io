@@ -1,5 +1,6 @@
 ---
 title: LazySysAdmin靶场
+cover: /images/covers/095145PXa9l.jpg
 date: 2025-10-17 13:21:17
 tags:
    渗透测试

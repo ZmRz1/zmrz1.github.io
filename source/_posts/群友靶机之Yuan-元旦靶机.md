@@ -1,5 +1,6 @@
 ---
 title: 群友靶机之Yuan(元旦靶机)
+cover: /images/covers/233433D9Swx.jpg
 date: 2026-01-01 21:44:50
 tags: 渗透靶场
 ---

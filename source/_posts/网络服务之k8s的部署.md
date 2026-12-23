@@ -1,5 +1,6 @@
 ---
 title: 网络服务之k8s的部署
+cover: /images/covers/22313079WGL.jpg
 date: 2025-11-24 00:48:53
 tags:
 ---

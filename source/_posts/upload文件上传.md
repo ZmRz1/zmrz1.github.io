@@ -1,5 +1,6 @@
 ---
 title: upload知识点
+cover: /images/covers/131156zm7Pa.jpg
 date: 2025-03-12 21:03:35
 tags: 
   ctf基础知识

@@ -1,5 +1,6 @@
 ---
 title: Link2-群友靶机
+cover: /images/covers/121756TqnQ3.jpg
 date: 2026-04-26 01:35:12
 tags:
 ---

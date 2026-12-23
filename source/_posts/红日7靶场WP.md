@@ -1,5 +1,6 @@
 ---
 title: 红日7靶场WP
+cover: /images/covers/215840JJkCW.jpg
 date: 2026-06-15 21:37:28
 tags: 域渗透wp
 ---

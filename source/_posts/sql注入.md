@@ -1,5 +1,6 @@
 ---
 title: sql注入
+cover: /images/covers/153154l8WHq.jpg
 date: 2024-11-11 00:44:06
 tags: 
   ctf基础知识

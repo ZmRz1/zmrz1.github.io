@@ -1,5 +1,6 @@
 ---
 title: buu刷题日记
+cover: /images/covers/085124cXEz8.jpg
 date: 2025-09-22 17:59:01
 tags: 刷题
 categories:

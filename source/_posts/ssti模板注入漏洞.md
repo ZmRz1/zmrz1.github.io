@@ -1,5 +1,6 @@
 ---
 title: ssti模板注入漏洞
+cover: /images/covers/143737MCn4W.jpg
 date: 2025-08-21 23:24:18
 tags: 
   ctf基础知识

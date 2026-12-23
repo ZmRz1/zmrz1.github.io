@@ -1,5 +1,6 @@
 ---
 title: 小迪VPC四
+cover: /images/covers/222532YQ65J.jpg
 date: 2026-12-21 01:30:38
 tags:
   - 内网靶场

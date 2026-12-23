@@ -1,5 +1,6 @@
 ---
 title: 浅谈python反序列化
+cover: /images/covers/163930kxGdJ.jpg
 date: 2025-10-16 23:33:54
 tags:
 ---

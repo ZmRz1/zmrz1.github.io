@@ -1,5 +1,6 @@
 ---
 title: 渗透测试之Linux提权（一）
+cover: /images/covers/221414FrSbs.jpg
 date: 2025-11-28 21:34:59
 tags: 渗透测试基础知识
 ---

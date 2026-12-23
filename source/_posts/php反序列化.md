@@ -1,5 +1,6 @@
 ---
 title: php反序列化
+cover: /images/covers/1627553KXGu.jpg
 date: 2024-11-27 20:32:46
 tags: ctf学习
 ---

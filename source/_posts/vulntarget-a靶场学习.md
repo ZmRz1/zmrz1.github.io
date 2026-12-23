@@ -1,5 +1,6 @@
 ---
 title: vulntarget-a靶场学习
+cover: /images/covers/232758BgSXt.jpg
 date: 2026-05-07 23:37:07
 tags: 内网靶场
 
